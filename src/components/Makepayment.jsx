@@ -79,11 +79,11 @@ const Makepayment = () => {
         alt="" className='product_img mt-3' />
 
             <div className="card-body">
-                <h2 className="text-info"> {product.product_name}</h2>
+                <h2 className="text-info"> {product.product_name.slice(0,40)}</h2>
 
-                <p className="text-dark">{product.product_description}</p>
+                <p className="text-dark">{product.product_description.slice(0,40)}...</p>
 
-                <h3 className="text-warning">{product.product_cost}</h3> <br />
+                <h3 className="text-warning">$ {product.product_cost}</h3> <br />
 
                 <form  onSubmit={handlesubmit}>
                     {loading && <Loader/>}

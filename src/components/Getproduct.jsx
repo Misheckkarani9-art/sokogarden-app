@@ -61,19 +61,18 @@ const Getproduct = () => {
       <div className="card shadow">
         <img src={img_url + product.product_photo}
         alt="" className='product_img mt-3' />
-
         <div className="card body">
-          <h5 className="text-success">{product.product_name}</h5>
+          <h5 className="text-success">{product.product_name.slice(0,25)}</h5>
 
-          <p className="text-secondary"> {product.product_description.slice(0,70)}...</p>
+          <p className="text-secondary"> {product.product_description.slice(0,30)}...</p>
 
-          <h4 className="text-warning">{product.product_cost}</h4>
+          <h4 className="text-warning">$ {product.product_cost}</h4>
 
-          <button className="btn btn-outline-info text-secondary" onClick={() => navigate("/makepayment" , {state :{product}})}>Purchase Now</button>
+          <button className="btn btn-outline-info text-success" onClick={() => navigate("/makepayment" , {state :{product}})}><b>Purchase Now</b></button>
         </div>
       </div>
      </div>
-     ) )}
+     ) )} <br />
 
 
     </div>

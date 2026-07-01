@@ -1,0 +1,151 @@
+/* Background */
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Center container */
+.row {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Card styling */
+.cards {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(20px);
+  border-radius: 20px;
+  padding: 40px 30px;
+  color: #fff;
+  box-shadow: 0 8px 40px rgba(0,0,0,0.4);
+  transition: 0.3s ease;
+}
+
+.cards:hover {
+  transform: translateY(-5px);
+}
+
+/* Title */
+.cards h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Form group */
+.form-group {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+/* Inputs */
+.form-group input {
+  width: 100%;
+  padding: 14px 10px;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  font-size: 16px;
+}
+
+/* Floating label */
+.form-group label {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  color: #ccc;
+  font-size: 14px;
+  pointer-events: none;
+  transition: 0.3s ease;
+}
+
+/* Animate label */
+.form-group input:focus + label,
+.form-group input:not(:placeholder-shown) + label {
+  top: -8px;
+  left: 10px;
+  font-size: 12px;
+  color: #00d4ff;
+}
+
+/* Input focus */
+.form-group input:focus {
+  border: 1px solid #00d4ff;
+  box-shadow: 0 0 10px rgba(0,212,255,0.4);
+}
+
+/* Button */
+.btn-submit {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(45deg, #00d4ff, #0072ff);
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-submit:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 20px rgba(0, 212, 255, 0.5);
+}
+
+/* Success & Error */
+.success-box {
+  background: rgba(0, 255, 150, 0.15);
+  color: #00ffcc;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.error-box {
+  background: rgba(255, 0, 0, 0.15);
+  color: #ff4d4d;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+/* Loader */
+.loader-top {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+/* Signup link */
+.signup-link {
+  text-align: center;
+  margin-top: 20px;
+  color: #ccc;
+}
+
+.signup-link a {
+  color: #00d4ff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.signup-link a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .cards {
+    width: 90%;
+    padding: 30px 20px;
+  }
+}

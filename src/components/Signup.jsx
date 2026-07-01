@@ -63,7 +63,7 @@ const Signup = () => {
       setError(error.message)
 
     }
-  }
+  };
 
 
   return (
